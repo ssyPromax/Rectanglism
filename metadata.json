@@ -1,0 +1,6 @@
+{
+  "name": "Rectanglism",
+  "description": "多形状画中画拼图与精准网格排版修图工具，支持自定义画布、智能对齐辅助线、油漆桶上色、草稿自动保存与高清PNG导出分享。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

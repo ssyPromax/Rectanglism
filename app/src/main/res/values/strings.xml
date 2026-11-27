@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Rectanglism</string>
+    <string name="hub_subtitle">几何画中画与精准排版工坊</string>
+    <string name="action_new_canvas">新建画布</string>
+    <string name="action_drafts">草稿箱</string>
+    <string name="action_undo">撤回</string>
+    <string name="action_redo">重做</string>
+    <string name="action_export">导出</string>
+    <string name="action_back">返回草稿箱</string>
+    <string name="tool_canvas">画布</string>
+    <string name="tool_pip">画中画</string>
+    <string name="tool_photo">相册</string>
+    <string name="tool_bucket">油漆桶</string>
+    <string name="tool_layers">图层</string>
+    <string name="status_saved">已自动保存</string>
+    <string name="status_saving">正在保存…</string>
+    <string name="empty_drafts_title">开始你的第一幅构图</string>
+    <string name="empty_drafts_desc">自定义画布比例，添加任意形状画中画与相册图片，所有修改都会自动存入草稿箱。</string>
+</resources>
